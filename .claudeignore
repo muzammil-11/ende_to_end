@@ -1,0 +1,6 @@
+.env
+logs/
+__pycache__/
+*.lock
+poetry.lock
+package-lock.json
